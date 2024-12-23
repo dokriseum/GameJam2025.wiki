@@ -1,8 +1,8 @@
 # eMail
 
-Von: <kommunikation@bpb.de>
-Date: Fr., 13. Dez. 2024, 13:06
-Subject: bpb-Information: Beginn Bewerbungsphase bpb:Game Jam mit Schwerpunkt KI
+- Von: <kommunikation@bpb.de>
+- Date: Fr., 13. Dez. 2024, 13:06
+- Subject: bpb-Information: Beginn Bewerbungsphase bpb:Game Jam mit Schwerpunkt KI
 
 
 
@@ -12,7 +12,7 @@ Entwicklungsworkshop für Spiele der politischen Bildung // Vom 31. Januar bis 2
 
  
 
-Sehr geehrter Herr Junge, 
+Sehr geehrtes Volk, 
 
  
 
