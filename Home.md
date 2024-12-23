@@ -5,7 +5,7 @@
 - Subject: bpb-Information: Beginn Bewerbungsphase bpb:Game Jam mit Schwerpunkt KI
 
 
-
+```Text
 Jetzt bewerben: bpb:Game Jam mit Schwerpunkt KI
 
 Entwicklungsworkshop für Spiele der politischen Bildung // Vom 31. Januar bis 2. Februar 2025 in Attendorn // 50 kostenfreie Plätze zu vergeben // Jetzt bewerben unter www.bpb.de/gamejam 
@@ -84,6 +84,7 @@ info@bpb.de
 www.bpb.de
 
 Um Ihnen diese Information zur Verfügung zu stellen, werden Ihre E-Mail-Adresse, Ihr Vor- und Nachname sowie sonstige von Ihnen mitgeteilte personenbezogene Daten durch die Bundeszentrale für politische Bildung/bpb auf Grundlage von Art. 6 Abs. 1 f EU-DSGVO verarbeitet. Ausführliche Informationen zu Datenschutz und Betroffenenrechten finden Sie hier: www.bpb.de/datenschutz. Aus dem Verteiler austragen? Schicken Sie eine Mail an kommunikation@bpb.de.
+```
 
 ***
 
