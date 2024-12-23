@@ -20,3 +20,13 @@
 - **Genre**: Puzzle-/Aufbauspiel
 - **Inhalt**: Der Spieler sammelt Daten, um ein KI-Modell zu trainieren. Dabei müssen sie entscheiden, welche Daten ethisch vertretbar sind, welche Biases entstehen und wie transparent der Prozess sein sollte. Man beobachtet, wie sich unterschiedliche Datenstrategien auf die KI-Leistung, aber auch auf die gesellschaftliche Wahrnehmung auswirken.
 - **Lernziel**: Sensibilisierung für Datenauswahl, Bias, Ethik und Transparenz in KI-Systemen.
+
+## Stimmen der Zukunft
+- **Genre**: Interaktives Storytelling/Visual Novel
+- **Inhalt**: Der Spieler interagiert mit Charakteren in einer nahen Zukunft, in der Androiden (analog zu D:BH) von Menschen nicht mehr unterscheidbar sind. Man muss herausfinden, ob eine bestimmte Aussage von einer realen Person stammt oder von KI generiert wurde. Dabei erhält man Einblick in technische Hintergründe, mögliche Schutzmaßnahmen (digitale Wasserzeichen, Authentifizierungs-Tools) und gesellschaftliche Debatten.
+- **Lernziel**: Kritisches Bewusstsein für die Möglichkeiten von Deepfakes, (gesprochener) Desinformation und deren gesellschaftliche Folgen.
+
+## Synth-Ethos - Androiden leben
+- **Genre**: Interaktives Storytelling/Visual Novel || Rätselspiel 
+- **Inhalt**: Der Spieler ist in einer zuküftigen Welt, in der Androiden immer mehr menschliche Arbeit abnehmen. Doch durch ein Wurm werden die Schutzmechanismen der Androiden außer Kraft gesetzt und sind von Menschen nicht mehr zu unterscheiden. Der Spieler muss Entscheidungen, ob er den Wurm bekämpft oder den Androiden zum (friedlichen) Kampf zur Gleichstellung hilft.
+- **Lernziel**: Kritisches Bewusstsein für die Möglichkeiten von KI, Ethik/Moral ab wann etwas menschlich ist.
