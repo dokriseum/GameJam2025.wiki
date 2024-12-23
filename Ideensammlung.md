@@ -21,6 +21,16 @@
 - **Inhalt**: Der Spieler übernimmt die Rolle eines Politikers oder einer Regulierungsbehörden, die über KI-Gesetze, Datenschutzbestimmungen und Zugriffsrechte auf große KI-Modelle entscheiden. Er muss Interessen von Konzernen, Zivilgesellschaft, Medien und Bürger ausbalancieren.
 - **Lernziel**: Vermittlung von politischen und ökonomischen Zusammenhängen im Umgang mit KI, Bewusstsein für Machtkonzentrationen, Lobbyismus und die Bedeutung von Regulierung.
 
+***
+
+***
+
+***
+
+***
+
+***
+
 ## Fake News Detektiv
 - **Genre**: Recherche-Spiel
 - **Inhalt**: In einer von KI generierten Informationsflut muss der Protagonist als Journalist herausfinden, welche Nachrichten glaubwürdig und welche manipuliert sind. Das Spiel bietet Hinweise auf Verifikationsmethoden (Reverse Image Search, Quellenprüfung, Metadatenanalyse).
