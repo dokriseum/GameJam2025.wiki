@@ -26,8 +26,8 @@
 - **Inhalt**: Der Protagonist interagiert mit Charakteren in einer nahen Zukunft, in der Androiden (analog zu D:BH) von Menschen nicht mehr unterscheidbar sind. Man muss herausfinden, ob eine bestimmte Aussage von einer realen Person stammt oder von KI generiert wurde. Dabei erhält man Einblick in technische Hintergründe, mögliche Schutzmaßnahmen (digitale Wasserzeichen, Authentifizierungs-Tools) und gesellschaftliche Debatten.
 - **Lernziel**: Kritisches Bewusstsein für die Möglichkeiten von Deepfakes, (gesprochener) Desinformation und deren gesellschaftliche Folgen.
 
-> Charaktere rufen an (110, 112, 116117, ...) und stellen verschiedene Aufgaben, geben Meldungen, etc. -> was ist echt?
-> Virusbefall von KI?
+> - Charaktere rufen an (110, 112, 116117, ...) und stellen verschiedene Aufgaben, geben Meldungen, etc. -> was ist echt?
+> - Virusbefall von KI?
 
 
 ## Synth-Ethos - Androiden leben
