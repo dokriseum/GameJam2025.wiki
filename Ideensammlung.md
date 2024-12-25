@@ -80,14 +80,14 @@
 
 ***
 
-## NAME_ODER_IDEENTITEL
+## Draw my mind
 
 <details>
-<summary>NAME_ODER_IDEENTITEL</summary>
+<summary>Draw my mind</summary>
 
-- **Genre**: 
-- **Inhalt**: 
-- **Lernziel**: 
+- **Genre**: Rätselspiel
+- **Inhalt**: Der Spieler zeichnet ein Bild, bei dem das Motiv vorgegeben ist. Eine KI muss erraten, welches Motiv gezeichnet wird.
+- **Lernziel**: ???
 
 > - ÜBERLEGUNG_1
 
