@@ -95,14 +95,14 @@
 
 ***
 
-## NAME_ODER_IDEENTITEL
+## Dammbruch der Brandmauer
 
 <details>
 <summary>NAME_ODER_IDEENTITEL</summary>
 
 - **Genre**: 
-- **Inhalt**: 
-- **Lernziel**: 
+- **Inhalt**: Die Spielenden unterhalten sich mit populistischen AfD-Wählenden in Form eines Chatbots und sehen dabei zu, wie im Laufe ihres Gesprächs die "Brandmauer" bröckelt, in diesem Fall ein Sinnbild für gesellschaftlichen Zusammenhalt. Die Spielenden müssen mit dem Charakter vielleicht den Zugang zu Medien abschneiden, um die Dauerbeschallung zu unterbrechen.
+- **Lernziel**: KI kann sich sehr ähnlich anhören, wie tatsächliche Menschen, die anhand von Medien und Propaganda auf sozialen Medien sich Sprache aneignen, wie auch ein LLM das kann. Es sensibilisiert für einen kritischen Umgang in Gesprächen, um zu erkennen, welche Personen "hoffnungslos" ihren Medien und Narrativen nachplappern. 
 
 > - ÜBERLEGUNG_1
 
